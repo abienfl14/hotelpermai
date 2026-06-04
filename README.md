@@ -1,109 +1,248 @@
+# 🏨 Hotel Pamulang Permai
 
-# Hotel Hebat Web App
+Sistem Informasi Reservasi Hotel Berbasis Web menggunakan Laravel dan MySQL.
 
-This comprehensive hotel web application, developed using the Laravel V8 framework, offers a seamless journey from reservation to payment completion. With its intuitive interface and robust features, users can effortlessly browse available rooms, make reservations for their desired dates, manage bookings, and complete secure payments, all within a single platform. Built with a focus on user experience and efficiency, this application streamlines the entire hotel booking process for both guests and administrators, enhancing the overall experience for all stakeholders involved
+## 📖 Deskripsi Project
 
+Hotel Pamulang Permai merupakan aplikasi reservasi hotel berbasis web yang dikembangkan untuk mempermudah proses pemesanan kamar, pembayaran, verifikasi transaksi, check-in, check-out, serta pengelolaan data hotel secara terintegrasi.
 
+Sistem ini memiliki tiga jenis pengguna utama yaitu:
 
-## Features
+* Customer
+* Resepsionis
+* Admin
 
-- **Room Availability Search**: Users can search for room availability based on check-in dates, number of guests, and other preferences such as room type or amenities.
-- **Room Descriptions**: Detailed information about each available room type, including photos, amenities, bed sizes, and pricing.
-- **Room Reservation**: The ability to book rooms directly through the website by selecting check-in dates, number of rooms, and entering contact information.
-- **Reservation Confirmation**: Users receive an email or confirmation message after successfully booking a room with details of their reservation.
-- **Cancellation and Reservation Changes**: Feature allowing users to cancel or modify their reservations, with appropriate cancellation policies.
-- **Payment Options**: Providing various convenient payment methods, such as credit cards, bank transfers, or cash payment upon arrival.
-- **Calendar Integration**: Users can add their reservation details to their digital calendars to keep track of their stay dates.
+Setiap pengguna memiliki hak akses yang berbeda sesuai tugas dan tanggung jawabnya.
 
-## Screenshoots
+---
 
-![image](https://github.com/fauzanlm/laravel-hotel-web-app/assets/70043864/c16b2bf9-5049-49a5-bb8c-9fff8a8b4a32)
-![image](https://github.com/fauzanlm/laravel-hotel-web-app/assets/70043864/6bc14de1-7dee-4bd5-a27d-9a26cecaf2f1)
-![image](https://github.com/fauzanlm/laravel-hotel-web-app/assets/70043864/0aadcb07-d116-4141-9b84-1b5345c8ca2a)
-![image](https://github.com/fauzanlm/laravel-hotel-web-app/assets/70043864/15bc6d78-f56c-4680-bea4-052b41dc6b39)
-![image](https://github.com/fauzanlm/laravel-hotel-web-app/assets/70043864/ecba58e9-69a2-46a5-83cf-917676f22853)
-![image](https://github.com/fauzanlm/laravel-hotel-web-app/assets/70043864/ce3b8c94-fe5f-443d-af86-12e417751069)
-![image](https://github.com/fauzanlm/laravel-hotel-web-app/assets/70043864/9c612d77-c27d-480d-8638-7bcb3752f45f)
+# ✨ Fitur Utama
 
+## Customer
 
+* Registrasi akun
+* Login & Logout
+* Melihat daftar tipe kamar
+* Melihat detail kamar
+* Melakukan booking kamar
+* Melihat jumlah kamar tersedia
+* Memilih metode pembayaran
+* Upload bukti pembayaran
+* Melihat riwayat transaksi
+* Membatalkan transaksi
+* Cetak bukti reservasi
 
-## Tech Stack
+## Resepsionis
 
-**Framework:** Laravel, Bootstrap
+* Login sistem
+* Melihat daftar transaksi
+* Verifikasi pembayaran
+* Reject pembayaran
+* Check-In customer
+* Check-Out customer
+* Monitoring status transaksi
+* Melihat log aktivitas
 
-**Database:** MySQL or sqlite
+## Admin
 
+* Login sistem
+* Dashboard Admin
+* CRUD Tipe Kamar
+* CRUD Kamar
+* CRUD Fasilitas Kamar
+* CRUD Fasilitas Hotel
+* Monitoring transaksi
+* Monitoring log aktivitas
 
-## Run Locally
+---
 
+# 🛠️ Teknologi Yang Digunakan
 
-[Download .zip file](https://github.com/fauzanlm/laravel-hotel-web-app/archive/refs/heads/main.zip) and extract to your folder
+### Backend
 
-OR
+* Laravel
+* PHP 8.x
 
-Clone the project
+### Frontend
 
+* HTML
+* CSS
+* Bootstrap
+* JavaScript
+* jQuery
+
+### Database
+
+* MySQL
+
+### Tools
+
+* Visual Studio Code
+* Composer
+* XAMPP
+
+---
+
+# 🗄️ Database
+
+Beberapa tabel utama yang digunakan:
+
+* users
+* room_types
+* rooms
+* room_facilities
+* hotel_facilities
+* transactions
+* payments
+* customers
+* logs
+
+---
+
+# 📋 Alur Sistem
+
+1. Customer melakukan registrasi akun.
+2. Customer login ke sistem.
+3. Customer memilih tipe kamar.
+4. Customer melakukan reservasi.
+5. Sistem membuat transaksi.
+6. Customer melakukan pembayaran.
+7. Customer mengupload bukti pembayaran.
+8. Resepsionis melakukan verifikasi.
+9. Status transaksi menjadi Verified.
+10. Customer datang ke hotel.
+11. Resepsionis melakukan Check-In.
+12. Setelah masa inap selesai dilakukan Check-Out.
+13. Status kamar kembali tersedia.
+
+---
+
+# ⚙️ Cara Instalasi
+
+## Clone Repository
 
 ```bash
-  cd your-folder
-  git clone https://github.com/fauzanlm/laravel-hotel-web-app.git
+git clone https://github.com/username/hotel-pamulang-permai.git
 ```
 
-Go to the project directory
+## Masuk Folder Project
 
 ```bash
-  cd laravel-hotel-web-app
+cd hotel-pamulang-permai
 ```
 
-Install Packages
+## Install Dependency
 
 ```bash
-  composer install
+composer install
 ```
-Copy .env.example to .env
+
+## Copy Environment
 
 ```bash
-  cp .env.example .env
+cp .env.example .env
 ```
-Generate AppKey
+
+## Generate Key
 
 ```bash
-  php artisan key:generate
+php artisan key:generate
 ```
 
-Create a new database your-database-name
-Open .env on your code editor and set the .env database config
+## Konfigurasi Database
 
-```
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=your-database-name
+Edit file `.env`
+
+```env
+DB_DATABASE=hotel_pamulang_permai
 DB_USERNAME=root
 DB_PASSWORD=
 ```
 
-Migrate project to generate table
+## Jalankan Migration
 
 ```bash
-  php artisan migrate
+php artisan migrate
 ```
-After creating a table, we'll seeding database, run seed command
+
+## Jalankan Seeder
 
 ```bash
-  php artisan db:seed
+php artisan db:seed
 ```
-Run project
+
+## Menjalankan Server
 
 ```bash
-  php artisan serve
+php artisan serve
 ```
 
-open your project locally : http://localhost/8000 (port and host adjust)
+Akses:
 
+```text
+http://127.0.0.1:8000
+```
 
-## Authors
+---
 
-- [@fauzanlm](https://www.github.com/fauzanlm)
+# 🔐 Role Sistem
 
+## Admin
 
+Hak akses:
+
+* Mengelola kamar
+* Mengelola tipe kamar
+* Mengelola fasilitas hotel
+* Melihat log aktivitas
+
+## Resepsionis
+
+Hak akses:
+
+* Verifikasi pembayaran
+* Check-In
+* Check-Out
+* Monitoring transaksi
+
+## Customer
+
+Hak akses:
+
+* Booking kamar
+* Pembayaran
+* Upload bukti pembayaran
+* Melihat transaksi
+
+---
+
+# 📊 Modul Sistem
+
+* Authentication
+* Room Management
+* Room Type Management
+* Hotel Facility Management
+* Reservation Management
+* Payment Management
+* Verification Management
+* Check-In Management
+* Check-Out Management
+* Activity Log Management
+
+---
+
+# 👨‍💻 Developer
+
+Project dibuat sebagai tugas Rekayasa Perangkat Lunak (SDLC) Program Studi Sistem Informasi Universitas Pamulang.
+
+Nama Project:
+
+**Sistem Informasi Reservasi Hotel Pamulang Permai**
+
+Framework:
+
+**Laravel**
+
+Database:
+
+**MySQL**
